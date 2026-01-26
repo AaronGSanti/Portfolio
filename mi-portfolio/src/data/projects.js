@@ -10,12 +10,11 @@ import mysql from "../assets/databases/mysql.svg";
 import jquery from "../assets/languages/jquery.svg";
 import tailwind from "../assets/languages/tailwind.svg";
 import react from "../assets/languages/react.svg";
-import typescript from "../assets/languages/typescript.svg";
 
 //Meflix images
-import meflix1 from "../assets/projects/meflix/meflix(1).png";
-import meflix2 from "../assets/projects/meflix/meflix(2).png";
-import meflix3 from "../assets/projects/meflix/meflix(3).png";
+import meflix1 from "../assets/projects/meflix/meflix(1).PNG";
+import meflix2 from "../assets/projects/meflix/meflix(2).PNG";
+import meflix3 from "../assets/projects/meflix/meflix(3).PNG";
 
 //ExperienceBision images
 import bision from "../assets/projects/bision/bision.PNG";
@@ -34,9 +33,6 @@ import barrio3 from "../assets/projects/barrio_fino/admin(3).PNG";
 import barrio4 from "../assets/projects/barrio_fino/admin(4).PNG";
 import barrio5 from "../assets/projects/barrio_fino/admin(5).PNG";
 import barrio6 from "../assets/projects/barrio_fino/admin(6).PNG";
-
-//Portfolio images
-import portfolio from "../assets/projects/portfolio/portfolio.PNG";
 
 export const projects = [
     {
