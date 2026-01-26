@@ -15,6 +15,7 @@ function App() {
           loop
           muted
           playsInline
+          preload="auto"
           className="absolute inset-0 h-full w-full object-cover"
         >
           <source src="/video_fondo.mp4" type="video/mp4" />
