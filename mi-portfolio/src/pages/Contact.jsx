@@ -7,9 +7,9 @@ export default function Contact() {
     <>
       <Header />
 
-      <main className="max-w-3xl px-6">
+      <main className="max-w-xl px-6">
         <h2 className="font-display text-2xl font-bold tracking-tight text-white">
-          Contacta conmigo, sin ningún tipo de compromiso.
+          Contacta conmigo:
         </h2>
 
         <div className="mt-10 space-y-4">

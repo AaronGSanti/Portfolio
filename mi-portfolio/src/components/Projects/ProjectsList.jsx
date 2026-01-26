@@ -1,6 +1,6 @@
 export default function ProjectList({ projects = [] , selectedId, onSelect }) {
     return (
-        <section className="space-y-4 p-4 mx-2">
+        <section className="space-y-4 p-2 mx-2">
         {projects.map((project) => (
             <p
             key={project.id}
