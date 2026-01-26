@@ -10,6 +10,7 @@ import php from "../assets/languages/php.svg";
 import react from "../assets/languages/react.svg";
 import sass from "../assets/languages/sass.svg";
 import tailwind from "../assets/languages/tailwind.svg";
+import typescript from "../assets/languages/typescript.svg";
 
 import eclipse from "../assets/entornos/eclipse.svg";
 import intellij from "../assets/entornos/intellij-idea.svg";
@@ -36,15 +37,16 @@ export default function Stacks() {
 
         {/* Languages */}
         <div className="mt-10 flex flex-wrap gap-4">
-            <img src={bootstrap} alt="Bootstrap" className="h-10 opacity-80 hover:opacity-100 transition" title="Bootstrap"/>
-            <img src={css} alt="CSS" className="h-10 opacity-80 hover:opacity-100 transition" title="CSS"/>
-            <img src={html} alt="HTML" className="h-10 opacity-80 hover:opacity-100 transition" title="HTML"/>
             <img src={java} alt="Java" className="h-10 opacity-80 hover:opacity-100 transition" title="Java"/>
             <img src={javascript} alt="JavaScript" className="h-10 opacity-80 hover:opacity-100 transition" title="JavaScript"/>
+            <img src={typescript} alt="Typescript" className="h-10 opacity-80 hover:opacity-100 transition" title="Typescript"/>
             <img src={laravel} alt="Laravel" className="h-10 opacity-80 hover:opacity-100 transition" title="Laravel"/>
             <img src={php} alt="PHP" className="h-10 opacity-80 hover:opacity-100 transition" title="PHP"/>
             <img src={react} alt="React" className="h-10 opacity-80 hover:opacity-100 transition" title="React"/>
             <img src={sass} alt="Sass" className="h-10 opacity-80 hover:opacity-100 transition" title="SASS"/>
+            <img src={bootstrap} alt="Bootstrap" className="h-10 opacity-80 hover:opacity-100 transition" title="Bootstrap"/>
+            <img src={css} alt="CSS" className="h-10 opacity-80 hover:opacity-100 transition" title="CSS"/>
+            <img src={html} alt="HTML" className="h-10 opacity-80 hover:opacity-100 transition" title="HTML"/>
             <img src={tailwind} alt="Tailwind" className="h-10 opacity-80 hover:opacity-100 transition" title="Tailwind CSS"/>
             <img src={sql} alt="sql" className="h-10 opacity-80 hover:opacity-100 transition" title="MySQL"/>
             <img src={postgre} alt="postgre" className="h-10 opacity-80 hover:opacity-100 transition" title="PostgreSQL"/>

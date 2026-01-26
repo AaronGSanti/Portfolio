@@ -9,14 +9,14 @@ export default function ProjectCarousel({images = []}){
     const prev = () => setIndex((i) => (i - 1 + total) % total);
 
     return(
-        <div className="relative overflow-hidden">
+        <div className="relative overflow-hidden bg-zinc-900">
             <div className="flex transition-transform duration-500"
                 style={{ transform: `translateX(-${index * 100}%)` }}>
                 {images.map((src, i) => (
                     <img src={src} 
                     alt="" 
                     key={src + i}
-                    className="h-60 w-full flex-shrink-0 object-cover"
+                    className="h-60 w-full flex-shrink-0 object-contain"
                     loading="lazy"/>
                 ))}
             </div>

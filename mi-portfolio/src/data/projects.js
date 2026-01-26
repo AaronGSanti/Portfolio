@@ -10,6 +10,7 @@ import mysql from "../assets/databases/mysql.svg";
 import jquery from "../assets/languages/jquery.svg";
 import tailwind from "../assets/languages/tailwind.svg";
 import react from "../assets/languages/react.svg";
+import typescript from "../assets/languages/typescript.svg";
 
 //Meflix images
 import meflix1 from "../assets/projects/meflix/meflix(1).png";
@@ -32,6 +33,10 @@ import barrio2 from "../assets/projects/barrio_fino/admin(2).PNG";
 import barrio3 from "../assets/projects/barrio_fino/admin(3).PNG";
 import barrio4 from "../assets/projects/barrio_fino/admin(4).PNG";
 import barrio5 from "../assets/projects/barrio_fino/admin(5).PNG";
+import barrio6 from "../assets/projects/barrio_fino/admin(6).PNG";
+
+//Portfolio images
+import portfolio from "../assets/projects/portfolio/portfolio.PNG";
 
 export const projects = [
     {
@@ -61,7 +66,7 @@ export const projects = [
     {
         id:"p2",
         title: "ExperienceBision",
-        description: "Pagina para crear eventos entre marcas de concesionarios.",
+        description: "Pagina para crear y gestionar eventos entre marcas de concesionarios.",
         tags: [
             {
                 name:"Javascript",
@@ -156,6 +161,6 @@ export const projects = [
                 icon: tailwind
             },
         ],
-        images:[barrio, barrio2, barrio3, barrio4, barrio5]
+        images:[barrio6, barrio, barrio2, barrio3, barrio4, barrio5]
     }
 ]
